@@ -1,1 +1,3 @@
-Welcome to the ixl wiki!
+# Welcome to the ixl wiki! But this is a bit empty ...
+
+First wiki pages will be created soon!
